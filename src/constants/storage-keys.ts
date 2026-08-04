@@ -1,0 +1,17 @@
+export const STORAGE_KEYS = {
+  ACCESS_TOKEN: 'auth.accessToken',
+  REFRESH_TOKEN: 'auth.refreshToken',
+  USER: 'auth.user',
+  TENANT_SLUG: 'auth.tenantSlug',
+  CLINIC_NAME: 'auth.clinicName',
+  CLINIC_LOGO: 'auth.clinicLogo',
+  CLINIC_CODE: 'auth.clinicCode',
+  CLINIC_ID: 'auth.clinicId',
+  DEVICE_ID: 'auth.deviceId',
+  ACTIVE_PATIENT_ID: 'patient.activePatientId',
+  PLATFORM_PATIENT_EMAIL: 'auth.platformPatientEmail',
+  THEME_MODE: 'ui.themeMode',
+  FCM_TOKEN: 'push.fcmToken',
+  PERMISSIONS: 'auth.permissions',
+  BIOMETRIC_ENABLED: 'biometric.enabled',
+} as const;

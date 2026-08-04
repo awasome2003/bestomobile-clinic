@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "508300735606",
+    "project_id": "bestoclinic-df80c",
+    "storage_bucket": "bestoclinic-df80c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508300735606:android:6a4059eb75d4be3c0e5b57",
+        "android_client_info": {
+          "package_name": "com.bestoclinic.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVlUglxSRkDKblpr1TTbrAbS8r99Sf1Eo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508300735606:android:d35d5e2f7ffae9620e5b57",
+        "android_client_info": {
+          "package_name": "com.bestoclinicmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVlUglxSRkDKblpr1TTbrAbS8r99Sf1Eo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

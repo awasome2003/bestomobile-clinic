@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+*.apk
+*.aab
+
+# Keystores (sensitive)
+*.keystore
+*.jks
+
+# Environment — react-native-config bakes these into the native build.
+# This used to be covered by the parent repo's .gitignore; once
+# BestoClinicMobile became its own repo that protection was lost, so keep it
+# here. .env.example stays tracked as the template.
+.env
+.env.*
+!.env.example
+
+# iOS
+ios/build/
+ios/Pods/
+ios/DerivedData/
+
+# Metro
+.metro-health-check*
+
+# Misc
+*.log
+.DS_Store

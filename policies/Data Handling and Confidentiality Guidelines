@@ -1,0 +1,234 @@
+Data Handling & Confidentiality Guidelines
+For Patient Information
+Besto Clinic
+Effective Date: 
+
+1. Purpose
+These guidelines define how Besto Clinic handles, processes, stores, and protects patient information to ensure confidentiality, integrity, and compliance with applicable healthcare and data protection laws.
+Patient medical information is classified as Sensitive Personal Data and must be handled with the highest level of security.
+
+2. Scope
+These guidelines apply to:
+Employees and staff
+
+
+Developers and IT administrators
+
+
+Clinics and hospitals using the platform
+
+
+Doctors and healthcare providers
+
+
+Third-party service providers
+
+
+
+3. Classification of Patient Information
+Patient information includes but is not limited to:
+A. Personal Identifiers
+Name
+
+
+Contact details
+
+
+Date of birth
+
+
+Address
+
+
+Identification details
+
+
+B. Medical Information
+Consultation records
+
+
+Diagnosis
+
+
+Prescriptions
+
+
+Lab reports
+
+
+Medical history
+
+
+Teleconsultation recordings (if applicable)
+
+
+All such information is treated as Confidential Information.
+
+4. Data Collection Principles
+Besto Clinic follows these principles:
+Data Minimization – Collect only necessary information
+
+
+Purpose Limitation – Use data only for healthcare and operational purposes
+
+
+Lawful Processing – Obtain proper user consent
+
+
+Transparency – Inform users how their data is used
+
+
+
+5. Confidentiality Obligations
+🔒 Internal Confidentiality
+All employees must sign confidentiality agreements.
+
+
+Access to patient data is restricted on a need-to-know basis.
+
+
+Role-based access control is enforced.
+
+
+Administrative access is logged and monitored.
+
+
+🏥 Doctor & Clinic Responsibility
+Doctors and clinics using Besto Clinic:
+Must maintain confidentiality of patient data.
+
+
+Must not download, share, or misuse patient records.
+
+
+Must comply with applicable telemedicine and medical regulations.
+
+
+
+6. Secure Data Handling Practices
+A. Data in Transit
+Encrypted using SSL/TLS protocols.
+
+
+B. Data at Rest
+Encrypted storage for medical records.
+
+
+Secure cloud infrastructure.
+
+
+C. Authentication & Access
+Strong password policies
+
+
+Multi-factor authentication for admins
+
+
+Automatic session timeouts
+
+
+D. Logging & Monitoring
+System logs maintained for access tracking
+
+
+Suspicious activity monitoring
+
+
+Regular security audits
+
+
+
+7. Data Sharing Restrictions
+Patient data may only be shared:
+Between patient and consulting doctor
+
+
+With authorized clinic staff
+
+
+With payment processors (limited data only)
+
+
+With authorities if legally required
+
+
+Patient data will never be sold or used for advertising without explicit consent.
+
+8. Data Retention & Disposal
+Medical records are retained as required by applicable laws.
+
+
+Data no longer required will be securely deleted or anonymized.
+
+
+Disposal methods include secure digital wiping and access revocation.
+
+
+
+9. Breach Reporting
+In case of suspected data breach:
+Immediate internal escalation
+
+
+Security investigation
+
+
+User notification as required by law
+
+
+Corrective and preventive measures implemented
+
+
+
+10. Employee Training
+Besto Clinic ensures:
+Regular data protection training
+
+
+Awareness of confidentiality obligations
+
+
+Security best practices training for technical teams
+
+
+
+11. Prohibited Activities
+Strictly prohibited:
+Unauthorized access to patient records
+
+
+Sharing login credentials
+
+
+Downloading patient databases
+
+
+Using patient data for personal gain
+
+
+Accessing records without legitimate purpose
+
+
+Violations may result in termination and legal action.
+
+12. Compliance
+These guidelines are aligned with:
+Digital Personal Data Protection Act, 2023 (India)
+
+
+IT Act, 2000 (India)
+
+
+Telemedicine Practice Guidelines (India)
+
+
+
+13. Contact for Data Protection Concerns
+For confidentiality or data protection concerns:
+Bestowal Systems and Services Private Limited
+Email: contact@bestowalsystems.com / hr@bestowalsystems.com 
+Phone: +91 94055 30011
+Address: 2nd Floor, Office No.21, Wadhwani Plaza, Near Ambedkar chowk, Pimpri, Pune, Maharashtra, India - 411018.
+
+
+
